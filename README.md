@@ -49,6 +49,12 @@ Final-year **Software Engineering (`Génie Logiciel`)** student at **EPI Digital
 
 ## 🚀 Featured Engineering Projects
 
+### ⭐ PackPool — Collective Manufacturing Platform
+> B2B platform connecting growing brands and factories through shared packaging-production pools.
+* **Highlights:** Common production specifications, aggregated volume tiers, factory and brand workflows, and a responsive interface in Tunisian Arabic, English, and French.
+* **Stack:** `React` `TypeScript` `Vite` `Java 25` `Spring Boot` `GraphQL` `PostgreSQL`
+* **Repository:** [github.com/rayen01mhamdi/packpool](https://github.com/rayen01mhamdi/packpool)
+
 ### ⭐ Quimbielle — Commercial Paper Digitisation Platform
 > Full-stack enterprise web application built to digitise and streamline commercial-paper (*Kambiale* / Bill of Exchange) workflows.
 * **Highlights:** Reusable frontend architecture, authentication & role-based authorisation, relational database persistence, and automated document / PDF generation workflows.

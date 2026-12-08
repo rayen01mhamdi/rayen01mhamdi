@@ -143,10 +143,10 @@ Final-year **Software Engineering (`Génie Logiciel`)** student at **EPI Digital
 
 <p align="center">
   <a href="https://github.com/rayen01mhamdi">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=rayen01mhamdi&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true" alt="Rayen Mhamdi's GitHub stats" />
+    <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rayen01mhamdi&amp;theme=github_dark" alt="Rayen Mhamdi's GitHub stats" />
   </a>
   <a href="https://github.com/rayen01mhamdi?tab=repositories">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rayen01mhamdi&amp;layout=compact&amp;langs_count=8&amp;theme=tokyonight&amp;hide_border=true" alt="Top programming languages" />
+    <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rayen01mhamdi&amp;theme=github_dark" alt="Top languages by repository" />
   </a>
 </p>
 

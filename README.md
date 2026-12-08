@@ -139,14 +139,15 @@ Final-year **Software Engineering (`Génie Logiciel`)** student at **EPI Digital
 
 ---
 
-## 📈 GitHub Analytics
+## GitHub Analytics
 
-<div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=rayen01mhamdi&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rayen01mhamdi&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
+<p align="center">
+  <a href="https://github.com/rayen01mhamdi">
+    <img height="175" src="https://github-readme-stats.vercel.app/api?username=rayen01mhamdi&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true" alt="Rayen Mhamdi's GitHub stats" />
+  </a>
+  <a href="https://github.com/rayen01mhamdi?tab=repositories">
+    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rayen01mhamdi&amp;layout=compact&amp;langs_count=8&amp;theme=tokyonight&amp;hide_border=true" alt="Top programming languages" />
+  </a>
+</p>
 
-<br/>
-
-<!-- FOOTER WAVE -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E293B,100:0F172A&height=110&section=footer" width="100%" alt="Footer Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0284C7,50:1E293B,100:0F172A&amp;height=110&amp;section=footer" width="100%" alt="Footer wave" />

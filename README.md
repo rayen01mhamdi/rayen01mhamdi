@@ -60,6 +60,31 @@ Final-year **Software Engineering (`Génie Logiciel`)** student at **EPI Digital
 * **Highlights:** Reusable frontend architecture, authentication & role-based authorisation, relational database persistence, and automated document / PDF generation workflows.
 * **Stack:** `React` `Vite` `TypeScript` `Node.js` `Express.js` `PostgreSQL` `Prisma`
 
+### Velvora Kallista — E-commerce Storefront
+[](https://github.com/rayen01mhamdi#-velvora-kallista--e-commerce-storefront)
+
+> Product storefront for Velvora's Kallista Eau de Parfum, with brand storytelling and WhatsApp ordering with cash on delivery across Tunisia.
+
+- **Highlights:** Product details, founder and workshop story, guided order form, and direct WhatsApp order handoff.
+- **Live Website:** [velvoratestkalista.netlify.app](https://velvoratestkalista.netlify.app/)
+
+### 🔹 Velvora Orders Tracker — Order Operations Dashboard
+[](https://github.com/rayen01mhamdi#-velvora-orders-tracker--order-operations-dashboard)
+
+> Private browser-based tool for managing Velvora orders from WhatsApp and social channels.
+
+- **Highlights:** Order entry, fulfillment statuses, sales summaries, channel breakdowns, Excel export, and JSON backup/restore.
+- **Data:** Stored locally in the browser; this tool is not publicly hosted.
+- **Stack:** `HTML5` `CSS3` `JavaScript` `Local Storage`
+
+### 🔹 Jibi — Personal Finance Manager *(Backend in Development)*
+[](https://github.com/rayen01mhamdi#-jibi--personal-finance-manager-backend-in-development)
+
+> Spring Boot GraphQL backend foundation for managing personal finance accounts and authenticated users.
+
+- **Highlights:** JWT registration and login, account management, integration tests, and a relational schema for transactions and budgets.
+- **Stack:** `Java 21` `Spring Boot` `GraphQL` `Spring Security` `JWT` `JPA` `MySQL` `Flyway`
+
 ### 🔹 SAAIDENI — Offline Emergency Communication Android App *(In Development)*
 > Offline-first Android application helping travelers and individuals communicate during emergencies without speaking the local language.
 * **Highlights:** Visual symbol-based communication system translating essential needs into clear messages, designed for multilingual accessibility, privacy, and lightweight offline operation without accounts, remote servers, or ads.
@@ -79,22 +104,6 @@ Final-year **Software Engineering (`Génie Logiciel`)** student at **EPI Digital
 > Data-driven weather dashboard developed collaboratively in a three-person engineering team *(with Yahya Boubaker & Nassir Gaalish)*.
 * **Highlights:** Weather data integration, dynamic visualisations, and geolocation features.
 * **Stack:** `Angular` `Laravel` `TypeScript` `HTML5` `CSS3`
-
-### 🔹 Velvora Kallista — E-commerce Storefront
-> Product storefront for Velvora's Kallista Eau de Parfum, with brand storytelling and WhatsApp ordering with cash on delivery across Tunisia.
-* **Highlights:** Product details, founder and workshop story, guided order form, and direct WhatsApp order handoff.
-* **Live Website:** [velvoratestkalista.netlify.app](https://velvoratestkalista.netlify.app)
-
-### 🔹 Velvora Orders Tracker — Order Operations Dashboard
-> Private browser-based tool for managing Velvora orders from WhatsApp and social channels.
-* **Highlights:** Order entry, fulfillment statuses, sales summaries, channel breakdowns, Excel export, and JSON backup/restore.
-* **Data:** Stored locally in the browser; this tool is not publicly hosted.
-* **Stack:** `HTML5` `CSS3` `JavaScript` `Local Storage`
-
-### 🔹 Jibi — Personal Finance Manager *(Backend in Development)*
-> Spring Boot GraphQL backend foundation for managing personal finance accounts and authenticated users.
-* **Highlights:** JWT registration and login, account management, integration tests, and a relational schema for transactions and budgets.
-* **Stack:** `Java 21` `Spring Boot` `GraphQL` `Spring Security` `JWT` `JPA` `MySQL` `Flyway`
 
 ---
 

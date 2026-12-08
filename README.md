@@ -80,6 +80,22 @@ Final-year **Software Engineering (`Génie Logiciel`)** student at **EPI Digital
 * **Highlights:** Weather data integration, dynamic visualisations, and geolocation features.
 * **Stack:** `Angular` `Laravel` `TypeScript` `HTML5` `CSS3`
 
+### 🔹 Velvora Kallista — E-commerce Storefront
+> Product storefront for Velvora's Kallista Eau de Parfum, with brand storytelling and WhatsApp ordering with cash on delivery across Tunisia.
+* **Highlights:** Product details, founder and workshop story, guided order form, and direct WhatsApp order handoff.
+* **Live Website:** [velvoratestkalista.netlify.app](https://velvoratestkalista.netlify.app)
+
+### 🔹 Velvora Orders Tracker — Order Operations Dashboard
+> Private browser-based tool for managing Velvora orders from WhatsApp and social channels.
+* **Highlights:** Order entry, fulfillment statuses, sales summaries, channel breakdowns, Excel export, and JSON backup/restore.
+* **Data:** Stored locally in the browser; this tool is not publicly hosted.
+* **Stack:** `HTML5` `CSS3` `JavaScript` `Local Storage`
+
+### 🔹 Jibi — Personal Finance Manager *(Backend in Development)*
+> Spring Boot GraphQL backend foundation for managing personal finance accounts and authenticated users.
+* **Highlights:** JWT registration and login, account management, integration tests, and a relational schema for transactions and budgets.
+* **Stack:** `Java 21` `Spring Boot` `GraphQL` `Spring Security` `JWT` `JPA` `MySQL` `Flyway`
+
 ---
 
 ## 🛠️ Tech Stack

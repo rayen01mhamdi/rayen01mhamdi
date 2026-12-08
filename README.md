@@ -66,15 +66,17 @@ Final-year **Software Engineering (`Génie Logiciel`)** student at **EPI Digital
 > Product storefront for Velvora's Kallista Eau de Parfum, with brand storytelling and WhatsApp ordering with cash on delivery across Tunisia.
 
 - **Highlights:** Product details, founder and workshop story, guided order form, and direct WhatsApp order handoff.
+- **Repository:** [github.com/rayen01mhamdi/velvora-kallista-storefront](https://github.com/rayen01mhamdi/velvora-kallista-storefront)
 - **Live Website:** [velvoratestkalista.netlify.app](https://velvoratestkalista.netlify.app/)
 
 ### 🔹 Velvora Orders Tracker — Order Operations Dashboard
 [](https://github.com/rayen01mhamdi#-velvora-orders-tracker--order-operations-dashboard)
 
-> Private browser-based tool for managing Velvora orders from WhatsApp and social channels.
+> Public source repository for a browser-based tool managing Velvora orders from WhatsApp and social channels. Order data remains local to the browser.
 
 - **Highlights:** Order entry, fulfillment statuses, sales summaries, channel breakdowns, Excel export, and JSON backup/restore.
-- **Data:** Stored locally in the browser; this tool is not publicly hosted.
+- **Repository:** [github.com/rayen01mhamdi/velvora-orders-tracker](https://github.com/rayen01mhamdi/velvora-orders-tracker)
+- **Data:** Stored locally in the browser; no live hosted app.
 - **Stack:** `HTML5` `CSS3` `JavaScript` `Local Storage`
 
 ### 🔹 Jibi — Personal Finance Manager *(Backend in Development)*
@@ -83,6 +85,7 @@ Final-year **Software Engineering (`Génie Logiciel`)** student at **EPI Digital
 > Spring Boot GraphQL backend foundation for managing personal finance accounts and authenticated users.
 
 - **Highlights:** JWT registration and login, account management, integration tests, and a relational schema for transactions and budgets.
+- **Repository:** [github.com/rayen01mhamdi/jibi](https://github.com/rayen01mhamdi/jibi)
 - **Stack:** `Java 21` `Spring Boot` `GraphQL` `Spring Security` `JWT` `JPA` `MySQL` `Flyway`
 
 ### 🔹 SAAIDENI — Offline Emergency Communication Android App *(In Development)*
